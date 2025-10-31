@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f5f5f5;
+  color: #333;
+}
+
+h1 {
+  margin-top: 20px;
+  color: #007bff;
+}
+
+.aula {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin: 20px auto;
+  padding: 20px;
+  width: 250px;
+}
+
+#aulaA, #aulaB {
+  font-size: 2em;
+  color: #007bff;
+}
